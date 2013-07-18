@@ -1,0 +1,8 @@
+# KDE
+.directory
+
+# PHPStorm
+.idea/*
+
+# Apple
+.DS_Store
