@@ -4,7 +4,7 @@
 ### Mapped Superclasses
 > http://docs.doctrine-project.org/en/2.0.x/reference/inheritance-mapping.html#mapped-superclasses
 
-Une mapped superclass est une classe abstraite ou concrète qui fournit des informations de mapping à ses sous-classes, **MAIS** celle-ci n’est pas entité elle-même.
+Une *mapped superclass* est une classe abstraite ou concrète qui fournit des informations de *mapping* à ses sous-classes, **MAIS** celle-ci n’est pas entité elle-même.
 
 Pour les annotation spécifiques voir :
 * http://docs.doctrine-project.org/en/latest/reference/annotations-reference.html#mappedsuperclass
@@ -13,6 +13,34 @@ Pour les annotation spécifiques voir :
 ### Héritage table unique (Single table inheritance)
 > http://docs.doctrine-project.org/en/2.0.x/reference/inheritance-mapping.html#single-table-inheritance
 
-Single Table Inheritance is an inheritance mapping strategy where all classes of a hierarchy are mapped to a single database table. In order to distinguish which row represents which type in the hierarchy a so-called discriminator column is used.
+> Single Table Inheritance is an inheritance mapping strategy where all classes of a hierarchy are mapped to
+> a single database table. In order to distinguish which row represents which type in the hierarchy a 
+> so-called discriminator column is used.
 
-### Héritage tables multiples (Multiple table inheritance)
+### Héritage tables multiples (*Multiple table inheritance*)
+
+## Relations
+
+### *OneToMany* unidirectionnelle 
+
+Pour mettre en place une relation *OneToMany* unidirectionnelle avec Doctrine, il faut passer par une relation *ManyToMany* unidirectionnel. Voir les annotations correspondantes sur la documentation officielle de Doctrine :
+* http://docs.doctrine-project.org/en/2.0.x/reference/association-mapping.html#many-to-many-unidirectional
+
+## Comportements 
+
+Pour les amateurs des *behaviours* Symfony1, voici un *bundle* qui ajoutera l'équivalent dans vos projet Symfony2, un *must*. https://github.com/stof/StofDoctrineExtensionsBundle.
+
+* Timestampable
+Permet de remplir automatiquement les dates de créations et d'édition de vos entités
+* Blameable
+Permet de remplir automatiquement le dernier utilisateur ayant modifié une entité
+* Translatable, Translations
+Permet de préciser les propriétés devant etre traduites
+* Slug
+Permet la génération d'un *slug*, identifiant textuel, permettant d'identifier vos entités de manière unique
+
+> Cette extension tire pleinement partie des *listeners* Symfony. 
+
+Voici un exemple complet de l'implémentation, en annotations, de ces *behaviours* sur une entité :
+* https://github.com/l3pp4rd/DoctrineExtensions/blob/master/example/app/Entity/Category.php
+
