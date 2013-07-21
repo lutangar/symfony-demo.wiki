@@ -7,7 +7,7 @@ http://stackoverflow.com/questions/12059397/is-there-any-way-to-install-composer
 Créer un répertoire pour accueillir composer, par exemple :
 `C:\composer\bin`
 
-En invite de commande se rendre dans le répertoire créer et lancer :
+En invite de commande se rendre dans le répertoire créé et lancer :
 ````
 cd composer
 cd bin
@@ -24,10 +24,10 @@ Ajouter les lignes suivantes à l’aide de votre éditeur de texte favoris :
 php "%~dp0composer.phar" %*
 ````
 
-## Création d’un nouveau projet symfony
+## Création d’un nouveau projet Symfony
 http://symfony.com/fr/doc/current/book/installation.html
 
-Ouvrir l’invite de commande et se placer dans votre répertoire de travails (Workspace) :
+Ouvrir l’invite de commande et se placer dans votre répertoire de travail (Workspace) :
 ````
 cd workspace
 composer create-project symfony/framework-standard-edition repertoire-projet/ 2.3.1
@@ -39,7 +39,7 @@ composer create-project symfony/framework-standard-edition repertoire-projet/ 2.
 `extension=php_openssl.dll`
 
 
-Vous entrez alors en mode interactif, si vous n’avez pas de configuration particuliere appuyer sur entrée pour chacune des demandes, ceci laissera les valeurs par default.
+Vous entrez alors en mode interactif, si vous n’avez pas de configuration particulière appuyer sur entrée pour chacune des demandes, ceci laissera les valeurs par défaut.
 
 Votre projet est maintenant installé.
 
@@ -48,7 +48,7 @@ Votre projet est maintenant installé.
 Editer votre fichier vhost:
 `C:\wamp\bin\apache\conf\extra\httpd-vhosts.conf`
 
-Exemple de configuration en remplacant *projet* par le nom de votre projet
+Exemple de configuration en remplaçant *projet* par le nom de votre projet
 ````
 <VirtualHost *:80>
   ServerAdmin webmaster@projet
@@ -67,7 +67,7 @@ Exemple de configuration en remplacant *projet* par le nom de votre projet
 ````
 Redémarrer les services Wamp.
 
-Editer le fichier hosts:
+Editer le fichier *hosts*:
 `C:\WINDOWS\system32\drivers\etc`
 
 et ajouter la ligne suivante:
