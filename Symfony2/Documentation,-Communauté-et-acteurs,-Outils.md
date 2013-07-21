@@ -1,5 +1,3 @@
-# Documentation, Communauté et acteurs
-
 Recherche d'informations, présentation des enjeux, des outils et des acteurs s’articulant autour Symfony2.
 
 ## Recherche d'informations
