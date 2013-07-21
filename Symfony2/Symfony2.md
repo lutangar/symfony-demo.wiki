@@ -88,8 +88,8 @@ Ils sont aussi à l’origine de la création du [RestBundle](https://github.com
 ### Les bundles
 
 #### Trouver des bundles
-http://knpbundles.com/
-https://packagist.org/
+* http://knpbundles.com/
+* https://packagist.org/
 
 # Conventions
 
