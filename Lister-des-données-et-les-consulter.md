@@ -1,0 +1,1 @@
+https://github.com/JohanDufour/formation/wiki/Les-générateurs#génération-des-contrôleurs
