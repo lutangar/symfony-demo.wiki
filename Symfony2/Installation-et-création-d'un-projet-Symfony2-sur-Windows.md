@@ -1,6 +1,6 @@
-# Installation de composer
+## Installation de composer
 
-## Installation global de composer
+### Installation global de composer
 
 http://stackoverflow.com/questions/12059397/is-there-any-way-to-install-composer-globally-on-windows
 
@@ -24,7 +24,7 @@ Ajouter les lignes suivantes à l’aide de votre éditeur de texte favoris :
 php "%~dp0composer.phar" %*
 ````
 
-## Création d’un nouveau projet Symfony
+### Création d’un nouveau projet Symfony
 http://symfony.com/fr/doc/current/book/installation.html
 
 Ouvrir l’invite de commande et se placer dans votre répertoire de travail (Workspace) :
@@ -43,7 +43,7 @@ Vous entrez alors en mode interactif, si vous n’avez pas de configuration part
 
 Votre projet est maintenant installé.
 
-## Configurer un virtual host (hote virtuel)
+### Configurer un virtual host (hote virtuel)
 
 Editer votre fichier vhost:
 `C:\wamp\bin\apache\conf\extra\httpd-vhosts.conf`
@@ -74,4 +74,4 @@ et ajouter la ligne suivante:
 `127.0.0.1 projet`
 
 
-# Installation de Git
+## Installation de Git
