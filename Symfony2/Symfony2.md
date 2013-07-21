@@ -1,6 +1,6 @@
-# Recherche d’informations, communauté et acteurs
+# Communauté et acteurs
 
-Présentation des enjeux, des outils et  des acteurs s’articulant autour Symfony2.
+Recherche d'informations, présentation des enjeux, des outils et des acteurs s’articulant autour Symfony2.
 
 ## Documentation officielle
 
@@ -10,7 +10,12 @@ http://symfony.com/doc/current/index.html
 
 ## Communauté
 
-L'ensemble de la communauté est présent sur gitub.
+L'ensemble de la communauté est présent sur gitub. Lorsque l'on débute il est parfois difficile de faire ses propres choix
+face à une mutitude de sources d'informations. C'est pourquoi il peut-etre util d'avoir des  élement de comparaisons.
+Consulter les travaux de développeur experimentés, permmettra dans un premier temps d'assurer un choix, de dissipper des doutes.
+
+> Les choix sont avant tout guider par les besoins, il convient de trouver la mesure, entre l'état de l'art et la réalité de vos besoins.
+> L'idée n'est donc pas de reproduire ou encore de copier les choix d'autres: *vos choix* seront toujours les plus pértinent pour *vos besoins*.
 
 ### Les acteurs majeurs
 
@@ -19,10 +24,12 @@ https://github.com/sensiolabs
 
     * Fabien Potencier
 https://github.com/fabpot
+
 Lead developer de Symfony et co-fondateur de SensioLabs
 
 * KNP Labs
 https://github.com/KnpLabs
+
 Agence créer en 2009 par des développeurs promouvant Symfony.
 
     * Christophe Coevoet
@@ -36,10 +43,12 @@ https://github.com/lsmith77
 
 * Symfony
 https://github.com/symfony
+
 Tout les composants officiels de Symfony sont disponible indépendamment sur cette page.
 
     * Benjamin Eberlei
 https://github.com/beberlei
+
 Il est le lead developer de Doctrine 2, ORM privilégié de Symfony.
 
     * Johannes Schmitt
@@ -51,6 +60,7 @@ https://github.com/kriswallsmith
 
 * Friends of symfony ( Les amis de Symfony)
 https://github.com/FriendsOfSymfony
+
 Les amis de Symfony sont les créateurs du très connu UserBundle. Ils sont aussi à l’origine de la création du RestBundle permettant la création d’APIs et applications REST.
 
 Les outils nécessaires
