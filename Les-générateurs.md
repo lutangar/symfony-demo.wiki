@@ -22,14 +22,14 @@ Pour générer une entité en particulier nous pourrons utiliser :
 
 ## Génération des formulaires
 Ensuite nous allons générer nos formulaires pour chaque entité:
-`php app/console generate:doctrine:form NalodsExtranetMyBundle:MyEntity`
+* `php app/console generate:doctrine:form NalodsExtranetMyBundle:MyEntity`
 
 > /!\ Dans le cas d’entités héritées, privilégier la génération du formulaire de l’entité la plus haute, 
 > ensuite créer à la mains les différents formulaires hérités en se basant sur la hiérarchie de vos entités.
 
 ## Génération des contrôleurs
 Et enfin générer nos contrôleurs CRuD pour chaque entité:
-`php app/console generate:doctrine:crud`
+* `php app/console generate:doctrine:crud`
 
 > /!\ Comme pour les entités, le code généré pourra convenir à la mise en place d'un projet
 > mais il conviendra de l'adapter aux besoins.
