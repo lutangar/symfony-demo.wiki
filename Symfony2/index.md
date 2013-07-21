@@ -69,32 +69,22 @@ Les différents types d'héritages
 La magie des comportements
 Création d’entités
 
-
-
-
-
-
-
-
-
-
-Session 2:
 Mise en pratique des techniques basiques
 
-Journée 1 : Formulaires et traitements
+Formulaires et traitements
 Les formulaires
 Les types de formulaires et la soumission d’un formulaire
 Création/édition/suppression d’une entité (CrUD)
 Personnalisation des formulaires
 
-Journée 2 : Lister des données et les consulter
+Lister des données et les consulter
 Création d’un listing
 Les filtres
 La pagination
 Liens de création/édition/suppression
 Formalisation des échanges Ajax
 
-Journée 3 : Gestion des utilisateurs
+ Gestion des utilisateurs
 Sécurité, utilisateurs et groupes
 Le Firewall
 Installation, configuration d’un bundle tiers : FOSUserBundle
@@ -102,33 +92,14 @@ Créer son utilisateur
 Les groupes
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Session 3:
 Mise en pratique des techniques avancées
 
-Journée 1 : Symfony et les services
+Symfony et les services
 Les services dans symfony2
 Identifications des schémas et cas d’utilisation
 Mettre en place et configurer un service dans un cas pratique
 
-Journée 2 : Créer ses outils et bilan
+Créer ses outils et bilan
 Créer ses outils
 Classe utilitaire
 Extension Twig: un dumper en Twig
