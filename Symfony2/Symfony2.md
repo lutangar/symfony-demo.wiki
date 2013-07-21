@@ -7,7 +7,7 @@ Recherche d'informations, présentation des enjeux, des outils et des acteurs s�
 ### Documentation officielle
 La référence reste la documentation officiel, elle même versionnée, vous pourrez donc consultez la documentation de votre version de Symfony.
 La plupart de la documentation est de plus traduite en français, paternité oblige. Un must, à voir et à revoir, sans modération.
-[http://symfony.com/doc/current/index.html]
+http://symfony.com/doc/current/index.html
 
 ### Stackoverflow
 
@@ -24,14 +24,10 @@ vous aurez de forte chance de tomber sur une question ayant déjà trouvé répo
 
 ### Mailing lists
 
-Mailing list des développeurs
-https://groups.google.com/forum/#!forum/symfony-devs>
-
-Mailing list des utilisateurs
+* Mailing list des développeurs
+https://groups.google.com/forum/#!forum/symfony-devs
+* Mailing list des utilisateurs
 https://groups.google.com/forum/#!forum/symfony2
-
-Questions
-http://stackoverflow.com/questions/tagged/symfony2
 
 ### Forum
 http://forum.symfony-project.org/
@@ -41,7 +37,7 @@ http://feeds.feedburner.com/symfony/planet
 
 ## Communauté
 
-L'ensemble de la communauté est présent sur gitub. Lorsque l'on débute il est parfois difficile de faire ses propres choix
+L'ensemble de la communauté est présent sur Github. Lorsque l'on débute il est parfois difficile de faire ses propres choix
 face à une multitude de sources d'informations. C'est pourquoi il peut-être utile d'avoir des  élément de comparaisons.
 Consulter les travaux de développeur expérimentés, permettra dans un premier temps d'assurer un choix, de dissiper des doutes.
 
@@ -97,18 +93,21 @@ https://packagist.org/
 
 # Conventions
 
-http://symfony.com/fr/doc/current/contributing/code/conventions.html
-http://symfony.com/fr/doc/current/contributing/code/standards.html
-http://symfony.com/fr/doc/current/cookbook/bundles/best_practices.html
+* http://symfony.com/fr/doc/current/contributing/code/conventions.html
+* http://symfony.com/fr/doc/current/contributing/code/standards.html
+* http://symfony.com/fr/doc/current/cookbook/bundles/best_practices.html
 
-https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md
-https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md
-https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md
-https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md
+* https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md
+* https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md
+* https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md
+* https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md
 
 # Outils
 
-Comme vue précédemment
-Git & github, composer, EDI(Environnement de Développement intégré), Linux
+* Git & github
+* composer
+* EDI(Environnement de Développement intégré)
+* Linux
 
-Anglais, Diagramme de classes (Class diagram)
+* Anglais
+* Diagramme de classes (Class diagram)
