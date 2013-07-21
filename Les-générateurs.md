@@ -13,7 +13,12 @@ Pour générer une entité en particulier nous pourrons utiliser :
 > utiliser cette commande pour pour mettre à jour vos entités. 
 
 ## Génération de la base de données
+* Création 
 `php app/console doctrine:schema:create`
+* Mis à jour
+`php app/console doctrine:schema:update --force`
+* Suppression des tables
+`php app/console doctrine:schema:drop --force`
 
 ## Génération des formulaires
 Ensuite nous allons générer nos formulaires pour chaque entité:
