@@ -12,8 +12,8 @@ Pour générer les *getters* et les *setters* **d'UNE entité en particulier** :
 
 > /!\ Le générateur est juste une aide, il ne faut pas en abuser et ne pas considérer 
 > le code ainsi généré comme un absolu.
-> Modifier le code au besoin et une fois arrivé à un résultat satisfaisant, il conviendra de ne plus 
-> utiliser cette commande pour pour mettre à jour vos entités. 
+> Modifier le code au besoin et une fois arrivé à un résultat satisfaisant, car en effet les 
+> `getters/setters` manquants seront simplement ajoutés à la suite des votres.
 
 ## Génération de la base de données
 * Création :  
