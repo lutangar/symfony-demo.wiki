@@ -5,7 +5,7 @@ Pour générer toutes les entités d’un *bundle* :
 `php app/console doctrine:generate:entities MyNamespaceMyBundle`
 
 Pour générer une entité en particulier nous pourrons utiliser :  
-`php app/console doctrine:generate:entity MyNamespaceMyBundle:MyEntity`
+`php app/console doctrine:generate:entity`
 
 > /!\ Le générateur est juste une aide, il ne faut pas en abuser et ne pas considérer 
 > le code ainsi généré comme un absolu.
