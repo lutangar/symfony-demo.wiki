@@ -58,6 +58,9 @@ Agence créer en 2009 par des développeurs promouvant Symfony.
     * Christophe Coevoet
 https://github.com/stof
 
+    * Gediminas Morkevicius
+https://github.com/l3pp4rd
+
 * LIIP - Agence web suisse
 https://github.com/liip
 
