@@ -2,10 +2,10 @@
 http://symfony.com/fr/doc/current/cookbook/doctrine/reverse_engineering.html
 
 Pour générer toutes les entités d’un *bundle* :  
-`php app/console doctrine:generate:entitities NalodsExtranetMyBundle`
+`php app/console doctrine:generate:entitities MyNamespaceMyBundle`
 
 Pour générer une entité en particulier nous pourrons utiliser :  
-`php app/console doctrine:generate:entitity NalodsExtranetMyBundle:MyEntity`
+`php app/console doctrine:generate:entitity MyNamespaceMyBundle:MyEntity`
 
 > /!\ Le générateur est juste une aide, il ne faut pas en abuser et ne pas considérer 
 > le code ainsi généré comme un absolu.
@@ -22,7 +22,7 @@ Pour générer une entité en particulier nous pourrons utiliser :
 
 ## Génération des formulaires
 Ensuite nous allons générer nos formulaires pour chaque entité :  
-`php app/console generate:doctrine:form NalodsExtranetMyBundle:MyEntity`
+`php app/console generate:doctrine:form MyNamespaceMyBundle:MyEntity`
 
 > /!\ Dans le cas d’entités héritées, privilégier la génération du formulaire de l’entité la plus haute, 
 > ensuite créer à la mains les différents formulaires hérités en se basant sur la hiérarchie de vos entités.
