@@ -19,8 +19,10 @@ http://symfony.com/fr/doc/current/reference/forms/types.html
 ### Imbriquer un formulaire unique
 `$builder->add('media', new MediaType());`
 
-### Imbriquer une collection de formulaires  
-http://symfony.com/fr/doc/current/cookbook/form/form_collections.html
+### Imbriquer une collection de formulaires 
+Grâce au type de champs `collection` il est aussi possible d'imbriqué une collection :   http://symfony.com/fr/doc/current/reference/forms/types/collection.html
+
+Par exemple : 
 `$builder->add('medias', 'collection', array('type' => new MediaType()));`
 
 Pour aller plus loin, et permettre l'ajout de nouveaux `medias` depuis le formulaire, se référer à la documentation officiel :  
