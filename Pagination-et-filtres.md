@@ -32,7 +32,7 @@ Et l'`$objetsPagines` implémente quand à lui `Iterator` et `ArrayAccess` et  s
 </table>
 ````
 
-Et pour la pagination :
+Et pour la **pagination** :
 ````
 {{ knp_pagination_render(pagination) }}
 ````
@@ -54,3 +54,4 @@ Le *KnpPaginatorBundle* permet de plus, de facilement mettre en place des tris, 
 ````
 
 ## Filtres
+
