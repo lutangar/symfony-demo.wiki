@@ -7,7 +7,7 @@ Pour générer une entité et ses propriétés *from scratch* en mode interactif
 Pour générer les *getters* et les *setters* de **toutes les entités d’un bundle** :  
 `php app/console doctrine:generate:entities AcmeStoreBundle`
 
-Pour générer les *getters* et les *setters* d'**une entité en particulier** :
+Pour générer les *getters* et les *setters* **d'UNE entité en particulier** :
 `php app/console doctrine:generate:entities Acme/StoreBundle/Entity/Product`
 
 > /!\ Le générateur est juste une aide, il ne faut pas en abuser et ne pas considérer 
