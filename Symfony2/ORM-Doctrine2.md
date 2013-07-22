@@ -28,7 +28,8 @@ Pour mettre en place une relation *OneToMany* unidirectionnelle avec Doctrine, i
 
 ## Comportements 
 
-Pour les amateurs des *behaviours* Symfony1, voici un *bundle* qui ajoutera l'équivalent dans vos projet Symfony2, un *must*. https://github.com/stof/StofDoctrineExtensionsBundle.
+Pour les amateurs des *behaviours* Symfony1, voici un *bundle* qui ajoutera l'équivalent dans vos projet Symfony2, un *must*.  
+https://github.com/stof/StofDoctrineExtensionsBundle.
 
 * Timestampable
 Permet de remplir automatiquement les dates de créations et d'édition de vos entités
