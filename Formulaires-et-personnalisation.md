@@ -50,23 +50,28 @@ class Author
      * @Assert\NotBlank()
      * @Assert\Length(min = "3")
      */
-    private $firstName;
+    protected $firstName;
+
+    /**
+     * @Assert\Date()
+     */
+    protected $birthday;
 
    /**
     * @Assert\Email(groups={"registration"})
     */
-    private $email;
+    protected $email;
 
     /**
     * @Assert\NotBlank(groups={"registration"})
     * @Assert\Length(min=7, groups={"registration"})
     */
-    private $password;
+    protected $password;
 
     /**
     * @Assert\Length(min = "2")
     */
-    private $city;
+    protected $city;
 
     /**
      * @Assert\True(message = "Le mot de passe et le prénom doivent être différents")
