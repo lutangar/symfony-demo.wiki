@@ -17,7 +17,7 @@ Pour les annotation spécifiques voir :
 > a single database table. In order to distinguish which row represents which type in the hierarchy a 
 > so-called discriminator column is used.
 
-### Héritage tables multiples (*Multiple table inheritance*)
+### Héritage tables multiples (Multiple table inheritance)
 
 ## Relations
 
