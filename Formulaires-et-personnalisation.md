@@ -14,11 +14,14 @@ https://github.com/JohanDufour/formation/wiki/Les-générateurs#génération-des
 Il conviendra de configurer les champs selon vos besoins. Tout les types de champs de formulaires et leur documentation sont visibles à cette adresse :  
 http://symfony.com/fr/doc/current/reference/forms/types.html
 
-## Imbriquer une collection de formulaires
+## Imbrication de formulaires
+
+### Imbriquer un formulaire unique
+$builder->add('media', new MediaType());
+
+### Imbriquer une collection de formulaires  
 http://symfony.com/fr/doc/current/cookbook/form/form_collections.html
-
 `$builder->add('medias', 'collection', array('type' => new MediaType()));`
-
 
 ## Template twig
 
