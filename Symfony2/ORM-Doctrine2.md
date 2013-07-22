@@ -4,7 +4,7 @@
 ### Mapped Superclasses
 > http://docs.doctrine-project.org/en/2.0.x/reference/inheritance-mapping.html#mapped-superclasses
 
-Une *mapped superclass* est une classe abstraite ou concrète qui fournit des informations de *mapping* à ses sous-classes, **MAIS** celle-ci n’est pas entité elle-même.
+Une *mapped superclass* est une classe abstraite ou concrète qui fournit des informations de *mapping* à ses sous-classes, **MAIS** celle-ci n’est pas une entité elle-même.
 
 Pour les annotation spécifiques voir :
 * http://docs.doctrine-project.org/en/latest/reference/annotations-reference.html#mappedsuperclass
