@@ -23,6 +23,54 @@ http://symfony.com/fr/doc/current/reference/forms/types.html
 http://symfony.com/fr/doc/current/cookbook/form/form_collections.html
 `$builder->add('medias', 'collection', array('type' => new MediaType()));`
 
+## Validation
+
+Symfony dispose par défaut de 2 niveaux de validations :
+* validation html5
+* validation PHP
+
+### Validations avec les annotations  
+http://symfony.com/fr/doc/current/book/validation.html  
+
+Les assertions pour la validation en annotation sont décrite dans les entités elles mêmes :
+````
+// Acme/BlogBundle/Entity/Author.php
+use Symfony\Component\Validator\Constraints as Assert;
+
+class Author
+{
+    /**
+     * @Assert\NotBlank()
+     * @Assert\Length(min = "3")
+     */
+    private $firstName;
+
+   /**
+    * @Assert\Email(groups={"registration"})
+    */
+    private $email;
+
+    /**
+    * @Assert\NotBlank(groups={"registration"})
+    * @Assert\Length(min=7, groups={"registration"})
+    */
+    private $password;
+
+    /**
+    * @Assert\Length(min = "2")
+    */
+    private $city;
+
+    /**
+     * @Assert\True(message = "Le mot de passe et le prénom doivent être différents")
+     */
+    public function isPasswordLegal()
+    {
+        // return true or false
+    }
+}
+````
+
 ## Template twig
 
 Affichage du formulaire en une ligne :  
