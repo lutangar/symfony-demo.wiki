@@ -71,6 +71,16 @@ class Author
 }
 ````
 
+Dans cet exemple nous avons aussi spécifié des groupes de validation, car en pratique certaines validations n'auront lieu que sur un formulaire particulier. Pour un informer un formulaire du **groupe de validation** à utiliser nous pourrons préciser l'option suivante dans notre formulaire :  
+````
+    public function setDefaultOptions(OptionsResolverInterface $resolver)
+    {
+        return array(
+            ...
+            'validation_group' => array('mon_groupe_de_validation'),
+        );
+    }
+````
 ## Template twig
 
 Affichage du formulaire en une ligne :  
