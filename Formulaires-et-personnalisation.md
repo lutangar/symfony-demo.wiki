@@ -8,7 +8,7 @@ http://symfony.com/fr/doc/current/book/forms.html#formulaires-et-doctrine
 
 ## Type de champs
 
-Sur la base des classes de formulaires précédemment générés:
+Sur la base des classes de formulaires précédemment générés:  
 https://github.com/JohanDufour/formation/wiki/Les-générateurs#génération-des-contrôleurs
 
 Il conviendra de configurer les champs selon vos besoins. Tout les types de champs de formulaires et leur documentation sont visibles à cette adresse :  
