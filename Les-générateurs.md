@@ -2,10 +2,10 @@
 http://symfony.com/fr/doc/current/cookbook/doctrine/reverse_engineering.html
 
 Pour générer toutes les entités d’un *bundle* :  
-`php app/console doctrine:generate:entitities MyNamespaceMyBundle`
+`php app/console doctrine:generate:entities MyNamespaceMyBundle`
 
 Pour générer une entité en particulier nous pourrons utiliser :  
-`php app/console doctrine:generate:entitity MyNamespaceMyBundle:MyEntity`
+`php app/console doctrine:generate:entity MyNamespaceMyBundle:MyEntity`
 
 > /!\ Le générateur est juste une aide, il ne faut pas en abuser et ne pas considérer 
 > le code ainsi généré comme un absolu.
