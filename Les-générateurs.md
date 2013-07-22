@@ -1,13 +1,13 @@
 ## Génération des entités
 http://symfony.com/fr/doc/current/cookbook/doctrine/reverse_engineering.html
 
-Pour générer une entité et ses propriétés `from scratch` en mode interactif :  
+Pour générer une entité et ses propriétés *from scratch* en mode interactif :  
 `php app/console doctrine:generate:entity`
 
-Pour générer les *getters* et les *setters* de toutes les entités d’un *bundle* :  
+Pour générer les *getters* et les *setters* de **toutes les entités d’un bundle** :  
 `php app/console doctrine:generate:entities AcmeStoreBundle`
 
-Pour générer les *getters* et les *setters* d'une entité en particulier :
+Pour générer les *getters* et les *setters* d'**une entité en particulier** :
 `php app/console doctrine:generate:entities Acme/StoreBundle/Entity/Product`
 
 > /!\ Le générateur est juste une aide, il ne faut pas en abuser et ne pas considérer 
