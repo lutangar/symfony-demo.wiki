@@ -29,8 +29,15 @@ Symfony dispose par défaut de 2 niveaux de validations :
 * validation html5
 * validation PHP
 
-### Validations avec les annotations  
+### Validation avec les annotations  
 http://symfony.com/fr/doc/current/book/validation.html  
+
+Tout d'abord indiquer à Symfony la méthode de validation utilisé :  
+````
+# app/config/config.yml
+framework:
+    validation: { enable_annotations: true }
+````
 
 Les assertions pour la validation en annotation sont décrite dans les entités elles mêmes :
 ````
