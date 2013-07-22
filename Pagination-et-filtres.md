@@ -55,3 +55,4 @@ Le *KnpPaginatorBundle* permet de plus, de facilement mettre en place des tris, 
 
 ## Filtres
 
+https://github.com/knplabs/KnpPaginatorBundle/issues/25
