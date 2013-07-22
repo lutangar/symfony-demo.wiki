@@ -17,7 +17,7 @@ http://symfony.com/fr/doc/current/reference/forms/types.html
 ## Imbrication de formulaires
 
 ### Imbriquer un formulaire unique
-$builder->add('media', new MediaType());
+`$builder->add('media', new MediaType());`
 
 ### Imbriquer une collection de formulaires  
 http://symfony.com/fr/doc/current/cookbook/form/form_collections.html
