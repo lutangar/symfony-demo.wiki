@@ -3,5 +3,5 @@
 * [ORM Doctrine2](https://github.com/JohanDufour/formation/wiki/ORM-Doctrine2)
 * [Les générateurs](https://github.com/JohanDufour/formation/wiki/Les-générateurs)
 * [Formulaires et personnalisation](https://github.com/JohanDufour/formation/wiki/Formulaires-et-personnalisation)
-* [Lister des données et les consulter](https://github.com/JohanDufour/formation/wiki/Lister-des-données-et-les-consulter)
+* [Pagination et filtres](https://github.com/JohanDufour/formation-symfony2/wiki/Pagination-et-filtres)
 * [Gestion des medias](https://github.com/JohanDufour/formation/wiki/Gestion-des-medias)
