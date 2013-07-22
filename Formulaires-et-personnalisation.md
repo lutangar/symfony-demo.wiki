@@ -32,7 +32,7 @@ Symfony dispose par défaut de 2 niveaux de validations :
 ### Validation avec les annotations  
 http://symfony.com/fr/doc/current/book/validation.html  
 
-Tout d'abord indiquer à Symfony la méthode de validation utilisé :  
+Tout d'abord indiquer à Symfony la méthode de validation utilisée :  
 ````
 # app/config/config.yml
 framework:
