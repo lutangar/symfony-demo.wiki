@@ -23,6 +23,10 @@ http://symfony.com/fr/doc/current/reference/forms/types.html
 http://symfony.com/fr/doc/current/cookbook/form/form_collections.html
 `$builder->add('medias', 'collection', array('type' => new MediaType()));`
 
+Pour aller plus loin, et permettre l'ajout de nouveaux `medias` depuis le formulaire, se référer à la documentation officiel :  
+http://symfony.com/fr/doc/current/cookbook/form/form_collections.html#autoriser-de-nouveaux-tags-avec-le-prototypage
+
+
 ## Validation
 
 Symfony dispose par défaut de 2 niveaux de validations :
