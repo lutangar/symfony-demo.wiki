@@ -3,7 +3,7 @@
 ### Initialisation
 En supposant qu'un *repository* distant existe déjà :  
 1. Cloner le repository  
-`git clone repository`
+`git clone repository`  
 2. Créer sa propre branche de travail et se placer sur cette branche :  
 ````
 git branch my-branch`
