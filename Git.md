@@ -23,9 +23,9 @@ git pull --rebase orign master
 git branch my-branch
 git merge master
 ````  
-4 Résoudre les conflits éventuels et vérifier le bon fonctionnement de l'application.
-5 *Commiter* à nouveau si besoin, puis *pusher* sur votre branche distante.
-6 Puis se placer sur la branche `master` et `merger` votre branche de travail.
+4 Résoudre les conflits éventuels et vérifier le bon fonctionnement de l'application.  
+5 *Commiter* à nouveau si besoin, puis *pusher* sur votre branche distante.  
+6 Puis se placer sur la branche `master` et `merger` votre branche de travail.  
 ````  
 git branch master
 git merge my-branch
