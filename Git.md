@@ -1,7 +1,7 @@
 ## Processus basique et sûr
 
 ### Initialisation
-En supposant qu'un *repository* distant existe déjà :   
+En supposant qu'un *repository* distant existe déjà :  
 1. Cloner le repository  
 `git clone repository`
 
