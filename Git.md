@@ -34,4 +34,4 @@ git merge my-branch
 ````
 git push origin master
 git checkout my-branch
-```
+````
