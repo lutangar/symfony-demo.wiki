@@ -1,7 +1,6 @@
 ## Génération d'un nouveau bundle
-`
-php app/console generate:bundle --namespace=Acme/BlogBundle
-`
+`php app/console generate:bundle --namespace=Acme/BlogBundle --dir=src/`
+
 ## Génération des entités
 http://symfony.com/fr/doc/current/cookbook/doctrine/reverse_engineering.html
 
