@@ -26,6 +26,10 @@ Pour générer les *getters* et les *setters* **d'UNE entité en particulier** :
 * Suppression des tables :  
 `php app/console doctrine:schema:drop --force`
 
+> Si vous rencontrez une errreur **SQL**, il est possible de *dumper* les ordres de création de la base de 
+> donnée à l'aide de la commande suivante :  
+> `php app/console doctrine:schema:create --dump-sql`
+
 ## Génération des formulaires
 Ensuite nous allons générer nos formulaires pour chaque entité :  
 `php app/console generate:doctrine:form MyNamespaceMyBundle:MyEntity`
