@@ -15,7 +15,11 @@ $objetsPagines = $paginator->paginate(
 );
 ````
 
-Comme cité précédemment `$objetsNonPagines` pourrait très bien être une instance de `query`, `QueryBuilder`, `ArrayCollection` ou bien un `array`. Dans une recherche de performance, mieux vaut privilégié la pagination d'un objet relatif aux requêtes Doctrine (`query`, `QueryBuilder`, etc...), ainsi seulement le sous-ensemble des données utile à l'affichage sera rapatrié.
+Comme cité précédemment `$objetsNonPagines` pourrait très bien être une instance de `query`, `QueryBuilder`, `ArrayCollection` ou bien un `array`. 
+
+> Dans une recherche de performance, mieux vaut privilégié la pagination d'un objet relatif aux requêtes
+> Doctrine (`query`, `QueryBuilder`, etc...), ainsi seulement le sous-ensemble des données utile à 
+> l'affichage sera rapatrié.
 
 Et l'`$objetsPagines` implémente quand à lui `Iterator` et `ArrayAccess` et  sera donc manipulé, de manière transparente, comme la liste originale:  
 ````
