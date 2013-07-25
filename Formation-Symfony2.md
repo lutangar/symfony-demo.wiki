@@ -5,3 +5,6 @@
 * [Formulaires et personnalisation](https://github.com/JohanDufour/formation/wiki/Formulaires-et-personnalisation)
 * [Pagination et filtres](https://github.com/JohanDufour/formation-symfony2/wiki/Pagination-et-filtres)
 * [Gestion des medias](https://github.com/JohanDufour/formation/wiki/Gestion-des-medias)
+* [Git](https://github.com/JohanDufour/formation-symfony2/wiki/Git)
+* [Twitter Bootstrap CSS](https://github.com/JohanDufour/formation-symfony2/wiki/Twitter-Bootstrap-CSS)
+* [Twig](https://github.com//JohanDufour/formation-symfony2/wiki/Twig)
