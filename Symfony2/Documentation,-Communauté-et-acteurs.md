@@ -98,6 +98,8 @@ Ils sont aussi à l’origine de la création du [RestBundle](https://github.com
 * http://symfony.com/fr/doc/current/contributing/code/standards.html
 * http://symfony.com/fr/doc/current/cookbook/bundles/best_practices.html
 
+### PSR 
+*Proposed Standard Recommendation*  
 * https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md
 * https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md
 * https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md
