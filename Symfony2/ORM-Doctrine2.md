@@ -13,11 +13,12 @@ Pour les annotation spécifiques voir :
 ### Héritage table unique (Single table inheritance)
 > http://docs.doctrine-project.org/en/2.0.x/reference/inheritance-mapping.html#single-table-inheritance
 
-> Single Table Inheritance is an inheritance mapping strategy where all classes of a hierarchy are mapped to
-> a single database table. In order to distinguish which row represents which type in the hierarchy a 
-> so-called discriminator column is used.
+Single Table Inheritance is an inheritance mapping strategy where all classes of a hierarchy are mapped to
+a single database table. In order to distinguish which row represents which type in the hierarchy a 
+so-called discriminator column is used.
 
-### Héritage tables multiples (Multiple table inheritance)
+### Héritage tables multiples (Class table inheritance) 
+> http://docs.doctrine-project.org/en/2.0.x/reference/inheritance-mapping.html#class-table-inheritance
 
 ## Relations
 
@@ -44,4 +45,3 @@ Permet la génération d'un *slug*, identifiant textuel, permettant d'identifier
 
 Voici un exemple complet de l'implémentation, en annotations, de ces *behaviours* sur une entité :
 * https://github.com/l3pp4rd/DoctrineExtensions/blob/master/example/app/Entity/Category.php
-
